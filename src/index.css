@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Prompt", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #fdf2ed;
+  --color-surface: #ffffff;
+  --color-surface-warm: #fff8f3;
+  --color-surface-peach: #fceee8;
+  --color-surface-cream: #fef6e6;
+  --color-brand: #c85008;
+  --color-brand-dark: #9a3903;
+  --color-brand-light: #fff0e6;
+  --color-ink: #24160e;
+  --color-ink-muted: #786256;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-canvas);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.card-elevated {
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(180, 90, 40, 0.08);
+  box-shadow: 0 6px 24px -6px rgba(120, 48, 12, 0.07);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

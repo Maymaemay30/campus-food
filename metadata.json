@@ -1,0 +1,8 @@
+{
+  "name": "ระบบจองคิวโรงอาหาร — Campus Food Pre-Order",
+  "description": "ระบบสั่งอาหารล่วงหน้าและจองคิวรับอาหารโรงอาหารมหาวิทยาลัย รองรับทั้งฝั่งผู้รับบริการและร้านค้าโรงอาหารแบบเรียลไทม์",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
